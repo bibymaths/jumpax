@@ -1,0 +1,52 @@
+[workspace]
+name = "jumpax"
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-arm64", "win-64"]
+
+[dependencies]
+python = ">=3.12"
+
+[pypi-dependencies]
+jumpax = { path = ".", editable = true, extras = ["all"] }
+
+[feature.test.pypi-dependencies]
+pytest = ">=8"
+pytest-cov = ">=6"
+seaborn = ">=0.13"
+
+[feature.lint.pypi-dependencies]
+ruff = ">=0.8"
+pre-commit = ">=4"
+
+[feature.docs.pypi-dependencies]
+zensical = ">=0.1.7"
+mkdocstrings-python = ">=1.16"
+seaborn = ">=0.13"
+
+[feature.release.pypi-dependencies]
+build = ">=1.2"
+twine = ">=6"
+
+[feature.py314.dependencies]
+python = "3.14.*"
+
+[feature.py312.dependencies]
+python = "3.12.*"
+
+[feature.py313.dependencies]
+python = "3.13.*"
+
+[environments]
+default = { features = ["py314", "test", "lint", "docs", "release"], solve-group = "default" }
+py312 = ["py312", "test"]
+py313 = ["py313", "test"]
+
+[tasks]
+test = "python -m pytest -q"
+cov = "python -m pytest -q --cov=jumpax --cov-report=term-missing --cov-report=xml"
+lint = "ruff check ."
+docs-figures = "python examples/render_docs_figures.py --output docs/assets/figures"
+docs = "zensical build --clean"
+docs-serve = "zensical serve"
+build = "python -m build"
+check-dist = "twine check --strict dist/*"

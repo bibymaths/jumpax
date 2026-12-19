@@ -1,0 +1,124 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "jumpax"
+dynamic = ["version"]
+description = "Jump-diffusion generator matching for irregular time series in JAX"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Abhinav Mishra" }]
+maintainers = [{ name = "Abhinav Mishra" }]
+requires-python = ">=3.12"
+keywords = [
+  "jax",
+  "jump-diffusion",
+  "generator matching",
+  "irregular time series",
+  "generative models",
+  "stochastic processes",
+  "equinox",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Typing :: Typed",
+]
+dependencies = [
+  "jax>=0.4.38",
+  "equinox>=0.11.12",
+  "optax>=0.2.4",
+  "numpy>=1.26",
+  "scipy>=1.12",
+]
+
+[project.optional-dependencies]
+pandas = ["pandas>=2.2"]
+plot = ["matplotlib>=3.9"]
+validation = ["diffrax>=0.6.2"]
+all = ["jumpax[pandas,plot,validation]"]
+
+[project.urls]
+Homepage = "https://github.com/bibymaths/jumpax"
+Documentation = "https://bibymaths.github.io/jumpax/"
+Source = "https://github.com/bibymaths/jumpax"
+Issues = "https://github.com/bibymaths/jumpax/issues"
+Changelog = "https://github.com/bibymaths/jumpax/blob/main/CHANGELOG.md"
+Paper = "https://arxiv.org/abs/2505.23215v2"
+
+[project.scripts]
+jumpax = "jumpax.benchmarks.cli:main"
+
+[dependency-groups]
+test = ["pytest>=8", "pytest-cov>=6", "diffrax>=0.6.2", "matplotlib>=3.9", "pandas>=2.2", "seaborn>=0.13"]
+lint = ["ruff>=0.8"]
+docs = ["zensical>=0.1.7", "mkdocstrings-python>=1.16", "matplotlib>=3.9", "pandas>=2.2", "seaborn>=0.13"]
+dev = [
+  { include-group = "test" },
+  { include-group = "lint" },
+  { include-group = "docs" },
+  "pre-commit>=4",
+  "build>=1.2",
+  "twine>=6",
+]
+
+[tool.hatch.version]
+path = "jumpax/__init__.py"
+
+[tool.hatch.build.targets.sdist]
+include = ["jumpax", "tests", "examples", "README.md", "LICENSE", "CHANGELOG.md", "CITATION.cff"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["jumpax"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = ["slow: long-running numerical checks"]
+filterwarnings = ["error::DeprecationWarning:jumpax.*"]
+
+[tool.coverage.run]
+source = ["jumpax"]
+branch = false
+
+[tool.coverage.report]
+fail_under = 95
+show_missing = true
+skip_covered = true
+exclude_also = [
+  "if __name__ == .__main__.:",
+  "if TYPE_CHECKING:",
+  "raise NotImplementedError",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = [".pixi", "site"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY", "RUF100"]
+ignore = [
+  "E731",   # lambda assignment is idiomatic in the numerical tests
+  "E741",   # single-letter mathematical names
+  "B023",   # closures inside scans bind loop variables intentionally
+  "B028",
+  "B905",   # zip(strict=...) would add noise to the numerical kernels
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B018", "E402"]
+"examples/*" = ["E402"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["jumpax"]
