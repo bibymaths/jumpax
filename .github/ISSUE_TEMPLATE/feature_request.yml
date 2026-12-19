@@ -1,0 +1,41 @@
+name: Feature request
+description: Suggest a new feature or an improvement to jumpax.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Open-ended ideas and usage questions are best discussed in
+        [GitHub Discussions](https://github.com/bibymaths/jumpax/discussions) first.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do, and why is it hard today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What should jumpax offer? A sketch of the API you have in mind helps.
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Workarounds or other libraries you have tried.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Papers, references, data sizes or plots that explain the request.
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      options:
+        - label: I would be willing to open a pull request for this.

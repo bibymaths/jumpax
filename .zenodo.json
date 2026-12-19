@@ -1,0 +1,37 @@
+{
+  "title": "jumpax: jump-diffusion generator matching for irregular time series in JAX",
+  "upload_type": "software",
+  "description": "<p>jumpax is a JAX library for generative modelling of continuous-time processes from irregularly and asynchronously sampled time series. It implements jump-diffusion generator matching (Pfohl et al., 2026, arXiv:2505.23215): a neural network is trained, without simulation, to match reference generators built from analytical diffusion and jump bridges, and can then generate new trajectories with both continuous and discontinuous dynamics.</p><p>The package provides a high-level fit/generate API, structured containers for observations and generated paths with tidy pandas export for plotting, synthetic dataset generators, and plotting helpers. Documentation: <a href=\"https://bibymaths.github.io/jumpax/\">https://bibymaths.github.io/jumpax/</a>.</p>",
+  "creators": [
+    {
+      "name": "Mishra, Abhinav"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "JAX",
+    "jump-diffusion",
+    "generator matching",
+    "irregular time series",
+    "generative models",
+    "stochastic processes",
+    "Equinox",
+    "Python"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2505.23215",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://bibymaths.github.io/jumpax/",
+      "relation": "isDocumentedBy",
+      "scheme": "url",
+      "resource_type": "publication-softwaredocumentation"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: >-
+  If you use jumpax in your work, please cite the software using the metadata
+  below, and also cite the paper that introduced the method (listed under
+  references).
+type: software
+title: "jumpax: jump-diffusion generator matching for irregular time series in JAX"
+abstract: >-
+  jumpax is a JAX library for generative modelling of continuous-time
+  processes from irregularly and asynchronously sampled time series. It
+  implements jump-diffusion generator matching: a neural network is trained,
+  without simulation, to match reference generators built from analytical
+  diffusion and jump bridges, and can then generate new trajectories with
+  both continuous and discontinuous dynamics.
+authors:
+  - family-names: Mishra
+    given-names: Abhinav
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+version: 0.1.0
+date-released: "2026-12-19"
+license: MIT
+repository-code: "https://github.com/bibymaths/jumpax"
+url: "https://bibymaths.github.io/jumpax/"
+keywords:
+  - JAX
+  - jump-diffusion
+  - generator matching
+  - irregular time series
+  - generative models
+  - stochastic processes
+  - Equinox
+references:
+  - type: article
+    title: "A Jump-Diffusion Framework for Irregular Time Series Generation"
+    authors:
+      - family-names: Pfohl
+        given-names: O.
+      - family-names: Chemseddine
+        given-names: J.
+      - family-names: Hagemann
+        given-names: P.
+      - family-names: Steidl
+        given-names: G.
+      - family-names: Wald
+        given-names: C.
+      - family-names: Jahn
+        given-names: T.
+    year: 2026
+    journal: arXiv
+    doi: 10.48550/arXiv.2505.23215
+    url: "https://arxiv.org/abs/2505.23215v2"
+    identifiers:
+      - type: other
+        value: "arXiv:2505.23215v2"
+        description: arXiv identifier (version 2)
