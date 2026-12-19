@@ -14,8 +14,7 @@
   <a href="https://bibymaths.github.io/jumpax/"><img alt="Docs" src="https://img.shields.io/badge/docs-zensical-e07a3f"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-765195"></a>
   <a href="https://arxiv.org/abs/2505.23215v2"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2505.23215-b31b1b"></a>
-  <!-- Replace with the Zenodo concept-DOI badge after the first release is archived. -->
-  <img alt="DOI" src="https://img.shields.io/badge/DOI-pending-lightgrey">
+  <a href="https://doi.org/10.5281/zenodo.25426383"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.25426383.svg"></a>
 </p>
 
 jumpax learns stochastic processes from trajectories observed at **irregular, trajectory-specific
@@ -89,7 +88,7 @@ jumpax moving-box --observations 20 --method superposition --output work/table-s
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the
 [Code of Conduct](CODE_OF_CONDUCT.md). If you use jumpax, please cite the software
-([CITATION.cff](CITATION.cff)) and the paper:
+([CITATION.cff](CITATION.cff), DOI [10.5281/zenodo.25426383](https://doi.org/10.5281/zenodo.25426383)) and the paper:
 
 ```bibtex
 @misc{pfohl2026jump,

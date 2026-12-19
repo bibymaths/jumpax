@@ -7,6 +7,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Documentation
+
+- Zenodo DOI for the software (concept DOI 10.5281/zenodo.25426383; version 0.1.0: 10.5281/zenodo.25426384) in the README badge, `CITATION.cff`
+  and the citation page.
+
 ## [0.1.0] - 2026-12-19
 
 First public release.

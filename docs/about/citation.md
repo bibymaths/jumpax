@@ -7,12 +7,14 @@ paper that introduced the method.
 
 <div class="jx-badges" markdown>
 
-![DOI pending](https://img.shields.io/badge/DOI-pending-a9cbd3?style=flat-square)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25426383.svg)](https://doi.org/10.5281/zenodo.25426383)
 
 </div>
 
-jumpax will be archived on [Zenodo](https://zenodo.org), which assigns a DOI to
-every release. Until the first archive exists, cite the repository and version.
+Every release is archived on [Zenodo](https://doi.org/10.5281/zenodo.25426383). The concept DOI
+[`10.5281/zenodo.25426383`](https://doi.org/10.5281/zenodo.25426383) always resolves to the latest version;
+cite a version DOI (version 0.1.0: [`10.5281/zenodo.25426384`](https://doi.org/10.5281/zenodo.25426384)) when you need
+results to be reproducible against an exact release.
 Citation metadata is kept in
 [`CITATION.cff`](https://github.com/bibymaths/jumpax/blob/main/CITATION.cff), and
 GitHub's **Cite this repository** button exports it as APA or BibTeX.
@@ -24,7 +26,7 @@ GitHub's **Cite this repository** button exports it as APA or BibTeX.
   year    = {2026},
   version = {0.1.0},
   url     = {https://github.com/bibymaths/jumpax},
-  note    = {DOI pending}
+  doi     = {10.5281/zenodo.25426384}
 }
 ```
 

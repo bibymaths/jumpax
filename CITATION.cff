@@ -18,6 +18,14 @@ authors:
     # orcid: "https://orcid.org/0000-0000-0000-0000"
 version: 0.1.0
 date-released: "2026-12-19"
+doi: 10.5281/zenodo.25426383
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25426383
+    description: Concept DOI for all versions of jumpax (resolves to the latest release)
+  - type: doi
+    value: 10.5281/zenodo.25426384
+    description: DOI of jumpax 0.1.0
 license: MIT
 repository-code: "https://github.com/bibymaths/jumpax"
 url: "https://bibymaths.github.io/jumpax/"
