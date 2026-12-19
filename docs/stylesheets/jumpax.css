@@ -1,0 +1,606 @@
+/* ==========================================================================
+   jumpax documentation theme
+   --------------------------------------------------------------------------
+   Brand palette (shared with jumpax.plotting so figures match the site):
+     teal   #126c85  primary, "diffusion"
+     ember  #e07a3f  accent, "jumps" (sparks)
+     violet #765195  secondary
+     ink    #17212b  dark text, base of the dark scheme
+     sand   #f4efe6  warm light surface
+     mist   #a9cbd3  light teal
+   ========================================================================== */
+
+:root {
+  --jx-teal: #126c85;
+  --jx-teal-dark: #0d5366;
+  --jx-teal-light: #3b8ea5;
+  --jx-teal-bright: #4fb3c8;
+  --jx-ember: #e07a3f;
+  --jx-ember-dark: #b85a22;
+  --jx-violet: #765195;
+  --jx-violet-light: #b496d1;
+  --jx-ink: #17212b;
+  --jx-sand: #f4efe6;
+  --jx-mist: #a9cbd3;
+
+  /* Semantic tokens, overridden per scheme below */
+  --jx-surface: #fbf9f5;
+  --jx-surface-strong: var(--jx-sand);
+  --jx-border: #e4ddd1;
+  --jx-heading: var(--jx-ink);
+  --jx-link: var(--jx-teal);
+  --jx-hero-from: var(--jx-sand);
+  --jx-hero-to: #ffffff;
+  --jx-card-shadow: 0 1px 2px rgba(23, 33, 43, 0.06), 0 4px 14px rgba(23, 33, 43, 0.06);
+}
+
+/* --------------------------------------------------------------------------
+   Light scheme
+   -------------------------------------------------------------------------- */
+
+[data-md-color-scheme="default"][data-md-color-primary="custom"] {
+  --md-primary-fg-color: #126c85;
+  --md-primary-fg-color--light: #3b8ea5;
+  --md-primary-fg-color--dark: #0d5366;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: rgba(255, 255, 255, 0.72);
+  --md-typeset-a-color: #126c85;
+}
+
+[data-md-color-scheme="default"][data-md-color-accent="custom"] {
+  --md-accent-fg-color: #e07a3f;
+  --md-accent-fg-color--transparent: rgba(224, 122, 63, 0.1);
+  --md-accent-bg-color: #ffffff;
+  --md-accent-bg-color--light: rgba(255, 255, 255, 0.7);
+}
+
+[data-md-color-scheme="default"] {
+  --md-default-fg-color: rgba(23, 33, 43, 0.9);
+  --md-default-fg-color--light: rgba(23, 33, 43, 0.6);
+  --md-default-fg-color--lighter: rgba(23, 33, 43, 0.32);
+  --md-default-fg-color--lightest: rgba(23, 33, 43, 0.08);
+  --md-typeset-color: #17212b;
+
+  --md-footer-bg-color: #17212b;
+  --md-footer-bg-color--dark: #10181f;
+
+  --md-typeset-mark-color: rgba(224, 122, 63, 0.22);
+  --md-typeset-table-color: rgba(23, 33, 43, 0.1);
+  --md-typeset-table-color--light: rgba(169, 203, 211, 0.14);
+
+  /* Code */
+  --md-code-bg-color: #f7f4ee;
+  --md-code-fg-color: #2a3642;
+  --md-code-hl-color: #126c85;
+  --md-code-hl-color--light: rgba(18, 108, 133, 0.1);
+  --md-code-hl-keyword-color: #765195;
+  --md-code-hl-string-color: #0d6a5a;
+  --md-code-hl-number-color: #b85a22;
+  --md-code-hl-special-color: #c0392b;
+  --md-code-hl-function-color: #126c85;
+  --md-code-hl-constant-color: #765195;
+  --md-code-hl-name-color: #2a3642;
+  --md-code-hl-operator-color: #5a6772;
+  --md-code-hl-punctuation-color: #5a6772;
+  --md-code-hl-comment-color: #7b8794;
+  --md-code-hl-generic-color: #7b8794;
+  --md-code-hl-variable-color: #9a4a1c;
+}
+
+/* --------------------------------------------------------------------------
+   Dark scheme (slate), built on ink
+   -------------------------------------------------------------------------- */
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 210deg;
+  --md-default-bg-color: #17212b;
+  --md-default-bg-color--light: rgba(23, 33, 43, 0.54);
+  --md-default-bg-color--lighter: rgba(23, 33, 43, 0.26);
+  --md-default-bg-color--lightest: rgba(23, 33, 43, 0.07);
+  --md-default-fg-color: rgba(238, 233, 224, 0.86);
+  --md-default-fg-color--light: rgba(238, 233, 224, 0.6);
+  --md-default-fg-color--lighter: rgba(238, 233, 224, 0.32);
+  --md-default-fg-color--lightest: rgba(238, 233, 224, 0.1);
+  --md-typeset-color: rgba(244, 239, 230, 0.88);
+
+  --md-footer-bg-color: #111a22;
+  --md-footer-bg-color--dark: #0c131a;
+
+  --md-typeset-mark-color: rgba(224, 122, 63, 0.3);
+  --md-typeset-table-color: rgba(238, 233, 224, 0.12);
+  --md-typeset-table-color--light: rgba(79, 179, 200, 0.06);
+
+  /* Code */
+  --md-code-bg-color: #1d2a36;
+  --md-code-fg-color: #dfe6ea;
+  --md-code-hl-color: #4fb3c8;
+  --md-code-hl-color--light: rgba(79, 179, 200, 0.12);
+  --md-code-hl-keyword-color: #c3a4e0;
+  --md-code-hl-string-color: #8fd3c4;
+  --md-code-hl-number-color: #f2a273;
+  --md-code-hl-special-color: #ff8f7a;
+  --md-code-hl-function-color: #6cc6d9;
+  --md-code-hl-constant-color: #c3a4e0;
+  --md-code-hl-name-color: #dfe6ea;
+  --md-code-hl-operator-color: #9fb0bd;
+  --md-code-hl-punctuation-color: #9fb0bd;
+  --md-code-hl-comment-color: #7f909e;
+  --md-code-hl-generic-color: #7f909e;
+  --md-code-hl-variable-color: #f2a273;
+
+  --jx-surface: #1c2833;
+  --jx-surface-strong: #22303c;
+  --jx-border: rgba(169, 203, 211, 0.16);
+  --jx-heading: #f4efe6;
+  --jx-link: #4fb3c8;
+  --jx-hero-from: #12303b;
+  --jx-hero-to: #17212b;
+  --jx-card-shadow: 0 1px 2px rgba(0, 0, 0, 0.25), 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+[data-md-color-scheme="slate"][data-md-color-primary="custom"] {
+  /* Header and tabs: deep teal so the light logo and text stay readable */
+  --md-primary-fg-color: #0f4c5e;
+  --md-primary-fg-color--light: #4fb3c8;
+  --md-primary-fg-color--dark: #0a3844;
+  --md-primary-bg-color: #f4efe6;
+  --md-primary-bg-color--light: rgba(244, 239, 230, 0.7);
+  --md-typeset-a-color: #4fb3c8;
+}
+
+[data-md-color-scheme="slate"][data-md-color-accent="custom"] {
+  --md-accent-fg-color: #e07a3f;
+  --md-accent-fg-color--transparent: rgba(224, 122, 63, 0.14);
+  --md-accent-bg-color: #17212b;
+  --md-accent-bg-color--light: rgba(23, 33, 43, 0.7);
+}
+
+/* --------------------------------------------------------------------------
+   Typography
+   -------------------------------------------------------------------------- */
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  color: var(--jx-heading);
+  letter-spacing: -0.01em;
+}
+
+.md-typeset h1 {
+  font-weight: 700;
+}
+
+.md-typeset h2 {
+  font-weight: 600;
+  padding-bottom: 0.2em;
+  border-bottom: 1px solid var(--jx-border);
+}
+
+.md-typeset a {
+  text-underline-offset: 0.18em;
+}
+
+.md-typeset a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--jx-ember);
+}
+
+/* Inline code reads as part of the sentence */
+.md-typeset :not(pre) > code {
+  border: 1px solid var(--jx-border);
+  border-radius: 0.2rem;
+}
+
+.md-typeset pre > code {
+  border-radius: 0.3rem;
+}
+
+/* Header: tidy logo spacing on the teal bar */
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  height: 1.6rem;
+  width: auto;
+}
+
+.md-tabs__link--active,
+.md-tabs__item--active .md-tabs__link {
+  font-weight: 600;
+}
+
+/* Thin ember rule under the header: the "spark" between diffusion and jumps */
+.md-tabs {
+  box-shadow: inset 0 -2px 0 rgba(224, 122, 63, 0.55);
+}
+
+/* --------------------------------------------------------------------------
+   Buttons
+   -------------------------------------------------------------------------- */
+
+.md-typeset .md-button {
+  border-radius: 0.4rem;
+  border-width: 1.5px;
+  color: var(--jx-link);
+  font-weight: 600;
+  padding: 0.55em 1.4em;
+  transition: background-color 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+
+.md-typeset .md-button--primary {
+  background-color: var(--jx-teal);
+  border-color: var(--jx-teal);
+  color: #ffffff;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .md-button--primary {
+  background-color: var(--jx-teal-bright);
+  border-color: var(--jx-teal-bright);
+  color: var(--jx-ink);
+}
+
+.md-typeset .md-button:focus,
+.md-typeset .md-button:hover {
+  background-color: var(--jx-ember);
+  border-color: var(--jx-ember);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* --------------------------------------------------------------------------
+   Tables
+   -------------------------------------------------------------------------- */
+
+.md-typeset table:not([class]) {
+  border: 1px solid var(--jx-border);
+  border-radius: 0.4rem;
+  font-size: 0.68rem;
+  overflow: hidden;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: var(--jx-surface-strong);
+  color: var(--jx-heading);
+  font-weight: 600;
+  border-bottom: 2px solid var(--jx-teal);
+}
+
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) th {
+  border-bottom-color: var(--jx-teal-bright);
+}
+
+.md-typeset table:not([class]) tbody tr:nth-child(even) {
+  background-color: var(--md-typeset-table-color--light);
+}
+
+.md-typeset table:not([class]) tbody tr:hover {
+  background-color: rgba(224, 122, 63, 0.06);
+  box-shadow: none;
+}
+
+/* --------------------------------------------------------------------------
+   Custom admonitions: "jump" (ember) and "math" (violet)
+   Usage:  !!! jump "Title"      /    ??? math "Derivation"
+   -------------------------------------------------------------------------- */
+
+:root {
+  --jx-icon-jump: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 15H6l7-14v8h5l-7 14v-8Z"/></svg>');
+  --jx-icon-math: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 4h13v5h-1l-1-3h-5.94l3.59 5.13L9.54 17H16l1-2h1v5H5l5.6-8L5 4Z"/></svg>');
+}
+
+.md-typeset .admonition.jump,
+.md-typeset details.jump {
+  border-color: var(--jx-ember);
+}
+
+.md-typeset .jump > .admonition-title,
+.md-typeset .jump > summary {
+  background-color: rgba(224, 122, 63, 0.1);
+}
+
+.md-typeset .jump > .admonition-title::before,
+.md-typeset .jump > summary::before {
+  background-color: var(--jx-ember);
+  -webkit-mask-image: var(--jx-icon-jump);
+  mask-image: var(--jx-icon-jump);
+}
+
+.md-typeset .jump > summary::after {
+  color: var(--jx-ember);
+}
+
+.md-typeset .admonition.math,
+.md-typeset details.math {
+  border-color: var(--jx-violet);
+}
+
+.md-typeset .math > .admonition-title,
+.md-typeset .math > summary {
+  background-color: rgba(118, 81, 149, 0.1);
+}
+
+.md-typeset .math > .admonition-title::before,
+.md-typeset .math > summary::before {
+  background-color: var(--jx-violet);
+  -webkit-mask-image: var(--jx-icon-math);
+  mask-image: var(--jx-icon-math);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .admonition.math,
+[data-md-color-scheme="slate"] .md-typeset details.math {
+  border-color: var(--jx-violet-light);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .math > .admonition-title::before,
+[data-md-color-scheme="slate"] .md-typeset .math > summary::before {
+  background-color: var(--jx-violet-light);
+}
+
+/* Built-in "note" picks up the brand teal */
+.md-typeset .admonition.note,
+.md-typeset details.note {
+  border-color: var(--jx-teal);
+}
+
+.md-typeset .note > .admonition-title,
+.md-typeset .note > summary {
+  background-color: rgba(18, 108, 133, 0.1);
+}
+
+.md-typeset .note > .admonition-title::before,
+.md-typeset .note > summary::before {
+  background-color: var(--jx-teal);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .admonition.note,
+[data-md-color-scheme="slate"] .md-typeset details.note {
+  border-color: var(--jx-teal-bright);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .note > .admonition-title::before,
+[data-md-color-scheme="slate"] .md-typeset .note > summary::before {
+  background-color: var(--jx-teal-bright);
+}
+
+/* --------------------------------------------------------------------------
+   Math
+   -------------------------------------------------------------------------- */
+
+.md-typeset div.arithmatex {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.2em 0;
+}
+
+.md-typeset div.arithmatex > * {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* --------------------------------------------------------------------------
+   Home page: hero and card grid
+   -------------------------------------------------------------------------- */
+
+.jx-hero {
+  position: relative;
+  margin: 0 0 2rem;
+  padding: 2.4rem 2rem 2rem;
+  border: 1px solid var(--jx-border);
+  border-radius: 0.8rem;
+  background:
+    radial-gradient(circle at 88% 12%, rgba(224, 122, 63, 0.14), transparent 32%),
+    linear-gradient(160deg, var(--jx-hero-from) 0%, var(--jx-hero-to) 78%);
+  text-align: center;
+  overflow: hidden;
+}
+
+.jx-hero__logo {
+  display: block;
+  width: min(22rem, 85%);
+  height: auto;
+  margin: 0 auto 1rem;
+}
+
+.md-typeset .jx-hero h1 {
+  margin: 0 0 0.6rem;
+  font-size: 1.6rem;
+  line-height: 1.25;
+  color: var(--jx-heading);
+}
+
+.jx-hero__tagline {
+  max-width: 36rem;
+  margin: 0 auto 1.4rem;
+  font-size: 0.9rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .jx-hero__tagline p {
+  margin: 0;
+}
+
+.jx-hero__actions,
+.md-typeset .jx-hero__actions > p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: center;
+  margin: 0;
+}
+
+.md-typeset .jx-hero__actions .md-button {
+  margin: 0;
+}
+
+.jx-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.9rem;
+  margin: 1.4rem 0;
+}
+
+.jx-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 1.1rem 0.6rem;
+  border: 1px solid var(--jx-border);
+  border-top: 3px solid var(--jx-teal);
+  border-radius: 0.6rem;
+  background-color: var(--jx-surface);
+  box-shadow: var(--jx-card-shadow);
+  transition: transform 140ms ease, border-color 140ms ease;
+}
+
+.jx-card:nth-child(2) {
+  border-top-color: var(--jx-ember);
+}
+
+.jx-card:nth-child(3) {
+  border-top-color: var(--jx-violet);
+}
+
+.jx-card:nth-child(4) {
+  border-top-color: var(--jx-mist);
+}
+
+.jx-card:hover {
+  transform: translateY(-2px);
+}
+
+.md-typeset .jx-card h3 {
+  margin: 0 0 0.4rem;
+  font-size: 0.86rem;
+  font-weight: 650;
+}
+
+.md-typeset .jx-card p {
+  margin: 0 0 0.6rem;
+  font-size: 0.74rem;
+}
+
+.md-typeset .jx-card .twemoji,
+.md-typeset .jx-card .lucide {
+  color: var(--jx-teal);
+}
+
+[data-md-color-scheme="slate"] .jx-card {
+  border-top-color: var(--jx-teal-bright);
+}
+
+[data-md-color-scheme="slate"] .jx-card:nth-child(2) {
+  border-top-color: var(--jx-ember);
+}
+
+[data-md-color-scheme="slate"] .jx-card:nth-child(3) {
+  border-top-color: var(--jx-violet-light);
+}
+
+[data-md-color-scheme="slate"] .jx-card:nth-child(4) {
+  border-top-color: var(--jx-mist);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .jx-card .twemoji {
+  color: var(--jx-teal-bright);
+}
+
+/* Scheme-specific images: append #only-light or #only-dark to the src */
+[data-md-color-scheme="default"] img[src$="#only-dark"],
+[data-md-color-scheme="slate"] img[src$="#only-light"] {
+  display: none;
+}
+
+/* Small badge row, e.g. on the citation page */
+.jx-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.jx-badges img {
+  height: 1.1rem;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .jx-hero {
+    padding: 1.6rem 1rem 1.4rem;
+  }
+
+  .md-typeset .jx-hero h1 {
+    font-size: 1.25rem;
+  }
+}
+
+/* Respect users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  .jx-card,
+  .md-typeset .md-button {
+    transition: none;
+  }
+
+  .jx-card:hover {
+    transform: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Home page: hide the edit/view actions so the hero spans the full width
+   -------------------------------------------------------------------------- */
+
+.md-content__inner:has(> .jx-hero) > .md-content__button {
+  display: none;
+}
+
+/* --------------------------------------------------------------------------
+   API reference (mkdocstrings)
+   -------------------------------------------------------------------------- */
+
+.md-typeset h1 code {
+  border: none;
+  background-color: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+:root,
+[data-md-color-scheme="default"] {
+  --doc-symbol-class-fg-color: #126c85;
+  --doc-symbol-class-bg-color: rgba(18, 108, 133, 0.1);
+  --doc-symbol-function-fg-color: #765195;
+  --doc-symbol-function-bg-color: rgba(118, 81, 149, 0.1);
+  --doc-symbol-method-fg-color: #765195;
+  --doc-symbol-method-bg-color: rgba(118, 81, 149, 0.1);
+  --doc-symbol-attribute-fg-color: #b85a22;
+  --doc-symbol-attribute-bg-color: rgba(224, 122, 63, 0.1);
+  --doc-symbol-parameter-fg-color: #b85a22;
+  --doc-symbol-parameter-bg-color: rgba(224, 122, 63, 0.1);
+  --doc-symbol-type_parameter-fg-color: #b85a22;
+  --doc-symbol-type_parameter-bg-color: rgba(224, 122, 63, 0.1);
+  --doc-symbol-module-fg-color: #17212b;
+  --doc-symbol-module-bg-color: rgba(169, 203, 211, 0.35);
+}
+
+[data-md-color-scheme="slate"] {
+  --doc-symbol-class-fg-color: #4fb3c8;
+  --doc-symbol-class-bg-color: rgba(79, 179, 200, 0.14);
+  --doc-symbol-function-fg-color: #c3a4e0;
+  --doc-symbol-function-bg-color: rgba(195, 164, 224, 0.12);
+  --doc-symbol-method-fg-color: #c3a4e0;
+  --doc-symbol-method-bg-color: rgba(195, 164, 224, 0.12);
+  --doc-symbol-attribute-fg-color: #f2a273;
+  --doc-symbol-attribute-bg-color: rgba(224, 122, 63, 0.14);
+  --doc-symbol-parameter-fg-color: #f2a273;
+  --doc-symbol-parameter-bg-color: rgba(224, 122, 63, 0.14);
+  --doc-symbol-type_parameter-fg-color: #f2a273;
+  --doc-symbol-type_parameter-bg-color: rgba(224, 122, 63, 0.14);
+  --doc-symbol-module-fg-color: #a9cbd3;
+  --doc-symbol-module-bg-color: rgba(169, 203, 211, 0.12);
+}
+
+/* Signature blocks sit on the warm code surface with a teal edge */
+.md-typeset .doc-signature {
+  border-left: 3px solid var(--jx-teal);
+  border-radius: 0.3rem;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .doc-signature {
+  border-left-color: var(--jx-teal-bright);
+}

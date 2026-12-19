@@ -1,0 +1,3 @@
+# `jumpax.losses`
+
+::: jumpax.losses

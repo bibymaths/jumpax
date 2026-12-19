@@ -1,0 +1,3 @@
+# `jumpax.sampling`
+
+::: jumpax.sampling

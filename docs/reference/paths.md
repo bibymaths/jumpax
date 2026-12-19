@@ -1,0 +1,3 @@
+# `jumpax.paths`
+
+::: jumpax.paths

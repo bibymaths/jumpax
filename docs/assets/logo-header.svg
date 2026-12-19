@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="t">
+  <title id="t">jumpax</title>
+  <!-- Light variant for the coloured header bar: bold strokes for small sizes -->
+  <polyline points="4,48 10,41.5 16,48 22,42 28,46"
+            fill="none" stroke="#f4efe6" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="32" y1="39" x2="32" y2="28" stroke="#f4efe6" stroke-opacity="0.6" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="0.1 5.5"/>
+  <circle cx="32" cy="20" r="7" fill="#e07a3f"/>
+  <polyline points="37,20.5 42,15 48,21.5 54,15.5 60,19"
+            fill="none" stroke="#f4efe6" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

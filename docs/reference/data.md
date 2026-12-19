@@ -1,0 +1,3 @@
+# `jumpax.data`
+
+::: jumpax.data

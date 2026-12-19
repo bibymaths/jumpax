@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64" role="img" aria-labelledby="t">
+  <title id="t">jumpax</title>
+  <g>
+    <polyline points="6,46 10,42.5 13.5,47 17.5,41.5 21,45.5 25,42 28.5,44.5"
+              fill="none" stroke="#4fb3c8" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="31.5" cy="43.5" r="2.6" fill="none" stroke="#4fb3c8" stroke-width="2"/>
+    <line x1="31.5" y1="38.5" x2="31.5" y2="25.5" stroke="#e07a3f" stroke-width="2" stroke-linecap="round" stroke-dasharray="0.1 4"/>
+    <circle cx="31.5" cy="20" r="4.6" fill="#e07a3f"/>
+    <g stroke="#e07a3f" stroke-width="1.8" stroke-linecap="round">
+      <line x1="31.5" y1="10.5" x2="31.5" y2="12.8"/>
+      <line x1="24.8" y1="13.3" x2="26.4" y2="14.9"/>
+      <line x1="38.2" y1="13.3" x2="36.6" y2="14.9"/>
+    </g>
+    <polyline points="36,20.5 39.5,17 43,21.5 47,16 50.5,20 54.5,16.5 58,19"
+              fill="none" stroke="#4fb3c8" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="72" y="44" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif"
+        font-size="38" font-weight="650" letter-spacing="-0.5">
+    <tspan fill="#f4efe6">jump</tspan><tspan fill="#4fb3c8">ax</tspan>
+  </text>
+</svg>

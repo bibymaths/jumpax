@@ -1,0 +1,3 @@
+# `jumpax.training`
+
+::: jumpax.training

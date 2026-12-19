@@ -1,0 +1,3 @@
+# `jumpax.plotting`
+
+::: jumpax.plotting

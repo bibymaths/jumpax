@@ -1,0 +1,3 @@
+# `jumpax.figures`
+
+::: jumpax.figures

@@ -1,0 +1,3 @@
+# `jumpax.generators`
+
+::: jumpax.generators

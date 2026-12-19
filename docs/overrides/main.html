@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{#- Extra favicon formats and the web app manifest.
+    theme.favicon (assets/favicon.svg) is emitted by base.html. -#}
+{% block extrahead %}
+  <link rel="icon" href="{{ 'assets/favicon.ico' | url }}" sizes="32x32">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ 'assets/favicon-32x32.png' | url }}">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ 'assets/favicon-16x16.png' | url }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ 'assets/apple-touch-icon.png' | url }}">
+  <link rel="manifest" href="{{ 'assets/site.webmanifest' | url }}">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#126c85">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f4c5e">
+{% endblock %}

@@ -1,0 +1,3 @@
+# `jumpax.models`
+
+::: jumpax.models
